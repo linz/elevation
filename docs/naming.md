@@ -22,6 +22,16 @@ which can be broken down as:
 - if the elevation dataset was captured over multiple years, include a hyphen and the `<end_year>` (using all four digits to indicate the year)
 - if the elevation dataset has been processed as a QC preview or if it only represents partial capture, include "- Preview" or "- Draft" at the end of the title, from the dataset `<lifecycle>`
 
+### Point Cloud Titles
+
+Point cloud datasets have no GSD or domain in their title:
+
+```
+<region>[ - <geographic_description>?] LiDAR Point Cloud (<start_year>[-<end_year>?])[ - <lifecycle>?]
+```
+
+The components follow the same rules as the elevation dataset title above, with "LiDAR Point Cloud" in place of "LiDAR", `<gsd>` and `<geospatial_category>`.
+
 ## Elevation Dataset S3 Paths
 
 The elevation dataset S3 path is also constructed from similar metadata.
@@ -161,4 +171,10 @@ Path: s3://nz-elevation/hawkes-bay/hawkes-bay_2020-2021/dem_1m/2193/collection.j
 ```
 Title: Canterbury - Kaikōura LiDAR 1m DEM (2016)
 Path: s3://nz-elevation/canterbury/kaikoura/dem_1m/2193/collection.json
+```
+
+Point cloud covering Hutt City in the Wellington region captured in 2023-2024
+
+```
+Title: Wellington - Hutt City LiDAR Point Cloud (2023-2024)
 ```
